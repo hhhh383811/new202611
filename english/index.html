@@ -90,6 +90,30 @@ h2 small{font-weight:500;font-size:14px;color:var(--soft);margin-left:6px}
 const ENTRIES = [
 /*ENTRIES-START*/
 {
+ id:"2026-12-10", date:"12월 10일 목", genre:"디즈니·픽사",
+ show:"The Incredibles (인크레더블, 2004)", where:"밥이 수트 고치러 에드나 집에 찾아간 장면", who:"에드나 모드 (슈퍼히어로 수트 디자이너)",
+ quote:"I never look back, darling. It distracts from the now.", ko:"난 절대 뒤돌아보지 않아, 자기. 지금에 집중이 안 되거든.",
+ sayKo:"아이 <span class='stress'>네</span>버 룩 <span class='stress'>백</span>, <span class='stress'>달</span>링. 잇 디스<span class='stress'>트랙</span>츠 프럼 더 <span class='stress'>나</span>우",
+ sayTip:"look back은 k가 겹쳐서 '룩백' 한 번에. It의 t는 멈추기만. distracts는 '트랙'에 힘 주고 끝 cts는 '츠'로 짧게. now는 '나우'로 길게 빼서 마무리.",
+ scene:"옛날 히어로 시절 얘기가 나오자 에드나가 단칼에 잘라버림. 과거 얘기 그만, 지금 할 일이나 하자는 에드나식 팩폭.",
+ expr:[
+  {en:"I never look back.", ko:"난 뒤 안 돌아봐 (후회·미련 없어)", note:"지난 일에 미련 없다는 쿨한 선언. 퇴사·이직 얘기할 때 'I don't look back.'으로 쓰면 딱.", say:"아이 <span class='stress'>네</span>버 룩 <span class='stress'>백</span>", tip:"never는 '네'에 힘, 뒤 '버'는 약하게. look back 붙여서 '룩백'"},
+  {en:"distract from ~", ko:"~에서 주의를 흐트러뜨리다", note:"집중 방해할 때. 'Don't let it distract you from the deadline.' 회사에서 진짜 자주 씀.", say:"디스<span class='stress'>트랙</span>트 프럼", tip:"distract 끝 t랑 from의 f가 만나서 t는 거의 안 들려 '디스트랙프럼'"},
+  {en:"focus on the now", ko:"지금에 집중하다", note:"the now = 지금 이 순간. 'live in the now'(현재를 살다)도 같은 결.", say:"<span class='stress'>포</span>커스 온 더 <span class='stress'>나</span>우", tip:"focus on은 연음돼서 '포커소온'"}
+ ],
+ words:[
+  {en:"dwell on", ko:"(지난 일을) 곱씹다, 계속 생각하다", ex:"Don't dwell on last month's mistake.", exKo:"지난달 실수 계속 곱씹지 마.", say:"<span class='stress'>드웰</span> 온 · 돈 <span class='stress'>드웰</span> 온 래스트 먼쓰 미<span class='stress'>스테</span>익", tip:"dwell on은 l이 굴러서 '드웰론'. last month는 t 삼켜 '래스먼쓰'"},
+  {en:"move on", ko:"털고 넘어가다", ex:"It's done. Let's move on.", exKo:"끝난 일이야. 넘어가자.", say:"<span class='stress'>무</span>브 <span class='stress'>온</span> · 잇츠 <span class='stress'>던</span>. 렛츠 무브 <span class='stress'>온</span>", tip:"move on 연음해서 '무본'. Let's는 '렛츠' 짧게"},
+  {en:"regret", ko:"후회(하다)", ex:"No regrets. I made the right call.", exKo:"후회 없어. 옳은 결정이었어.", say:"리<span class='stress'>그렛</span> · 노 리<span class='stress'>그렛</span>츠. 아이 메이드 더 <span class='stress'>라</span>잇 <span class='stress'>콜</span>", tip:"강세는 뒤 '그렛'. right의 t는 멈추기만 '라잇'"}
+ ],
+ use:[
+  {tag:"회사", en:"Let's not dwell on Q3. We need to focus on the year-end close.", ko:"3분기 얘긴 그만하고 연말 결산에 집중하죠.", say:"렛츠 낫 <span class='stress'>드웰</span> 온 큐<span class='stress'>쓰리</span>. 위 니드 투 <span class='stress'>포</span>커스 온 더 <span class='stress'>이</span>어엔드 <span class='stress'>클</span>로즈", tip:"need to는 d 삼켜서 '니트'. close(마감)는 명사라 '클로우스'처럼 s 소리"},
+  {tag:"이직", en:"I left. I never look back.", ko:"나왔어. 난 뒤 안 돌아봐.", say:"아이 <span class='stress'>레</span>프트. 아이 <span class='stress'>네</span>버 룩 <span class='stress'>백</span>", tip:"left의 t는 거의 안 들려 '레프'"},
+  {tag:"친구", en:"Stop scrolling. It distracts you from the now.", ko:"폰 그만 봐. 지금에 집중을 못 하잖아.", say:"스탑 <span class='stress'>스크롤</span>링. 잇 디스<span class='stress'>트랙</span>츠 유 프럼 더 <span class='stress'>나</span>우", tip:"scrolling은 '스크롤링'에서 l 두 번 굴려"}
+ ],
+ mission:"오늘 자꾸 신경 쓰이는 지난 일 하나 골라서 'Don't dwell on ~. Move on.' 으로 나한테 한 문장 써봐. 쓰고 나면 진짜 넘어가기."
+},
+{
  id:"2026-12-09", date:"12월 9일 수", genre:"직장·오피스물",
  show:"Succession (석세션)", where:"시즌 4 에피소드 2 'Rehearsal', 노래방 대면 장면", who:"로건 로이 (아빠 회장님)",
  quote:"I love you, but you are not serious people.", ko:"사랑한다. 근데 너넨 진지한 사람들이 못 돼. (판 키울 깜냥이 안 돼)",
